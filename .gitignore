@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+*.sqlite*
+*.db*
+*.bin
+*.json*
+*.log
+*.zip
+build/
+dist/
+browser/
+node_modules/
